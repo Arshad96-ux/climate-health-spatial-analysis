@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36611135/README.md)
 # Dengue Risk Index (DRI), Gorakhpur district
 
 Code for the study:

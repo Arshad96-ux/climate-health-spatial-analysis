@@ -1,0 +1,7 @@
+numpy
+scipy
+matplotlib
+tifffile
+imagecodecs
+opencv-python
+openpyxl
